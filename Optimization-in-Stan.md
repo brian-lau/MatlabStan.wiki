@@ -1,4 +1,4 @@
-MatlabStan provides an interface to Stan’s optimization methods. These methods obtain a point estimate by maximizing the posterior function defined for a model. The following example estimates the mean and variance from samples assumed to be drawn from normal distribution:
+MatlabStan provides an interface to Stan’s optimization methods to obtain a point estimate by maximizing the posterior function defined for a model. The following example estimates the mean and variance from samples assumed to be drawn from normal distribution:
 
 ```
 stdnorm = {
