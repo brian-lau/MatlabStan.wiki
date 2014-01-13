@@ -1,5 +1,6 @@
 ##Prerequisites
 MatlabStan has the following dependencies:
+
 1. C++ compiler
 2. [CmdStan](http://mc-stan.org/cmdstan.html): 2.0.1 or greater
 3. [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/):  0.3.0 or greater
@@ -9,7 +10,7 @@ The first two are covered in detail for different platforms in the [Stan Manual]
 [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) is a single Matlab file; installation simply add it to your Matlab path.
 
 ##Installation
-MatlabStan is written in pure Matlab. Installation is easy:
+MatlabStan is written in pure Matlab. To install:
 
 1. Obtain a copy [here](https://github.com/brian-lau/MatlabStan/archive/master.zip) or clone the repo.
 2. Add the resulting folder to your Matlab path.
@@ -21,7 +22,7 @@ Installing Steve Eddins's [linewrap](http://www.mathworks.com/matlabcentral/file
 ##Using MatlabStan
 
 ### Example: eight schools
-This is the classic 'eight schools' example from Section 5.5 of [Gelman et al (2003)](http://stat.columbia.edu/~gelman/book/). The following can be compared to the [Rstan](https://github.com/stan-dev/rstan/wiki/RStan-Getting-Started) and [Pystan](https://github.com/stan-dev/pystan/blob/develop/README.rst) versions.
+This is a classic example from Section 5.5 of [Gelman et al (2003)](http://stat.columbia.edu/~gelman/book/). The following can be compared to the [Rstan](https://github.com/stan-dev/rstan/wiki/RStan-Getting-Started) and [Pystan](https://github.com/stan-dev/pystan/blob/develop/README.rst) versions.
 ```
 schools_code = {
    'data {'
@@ -57,12 +58,11 @@ eta = fit.extract('permuted',true).eta;
 mean(eta)
 
 ```
-
-We can also specify the Stan model using a file. For example, we can download the file [`eight_schools.stan`](https://raw2.github.com/brian-lau/MatlabStan/master/Tests/eight_schools.stan) into our working directory and use the following call to stan instead:
+Stan models can also be defined using a file. For example, download the file [`eight_schools.stan`](https://raw2.github.com/brian-lau/MatlabStan/master/Tests/eight_schools.stan) into your working directory and use the following call:
 ```
 fit1 = stan('file','eight_schools.stan','data',schools_dat,'iter',1000,'chains',4);
 ```
-Once a model is fitted, we can use the fitted result as an input to `stan` with other data or settings. This saves us time compiling the C++ code for the model. For example, if we want to sample more iterations, we proceed as follows:
+Once a model is fitted, we can reuse the result as an input to `stan` with other data or settings. This saves us from having to compile the C++ code again (see also ). For example, if we want to sample more iterations:
 ```
 fit2 = stan('fit',fit1,'data',schools_dat,'iter',10000,'chains',4);
 ```
@@ -105,7 +105,6 @@ For each parameter, N_Eff is a crude measure of effective sample size,
 and R_hat is the potential scale reduction factor on split chains (at 
 convergence, R_hat=1).
 ```
-
 The `extract` method returns a struct or struct arrayfor parameters of interest
 ```
 % return a struct with all parameters
@@ -117,4 +116,8 @@ mu2 = fit.extract('pars','mu').mu;
 
 % returns individual chains (each array element is a chain)
 a = fit.extract('permuted',false);
+```
+Plotting traces is pretty basic at the moment
+```
+fit.traceplot;
 ```
