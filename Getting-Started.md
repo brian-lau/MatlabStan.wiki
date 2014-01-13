@@ -135,7 +135,7 @@ rats_dat = struct('N',size(y,1),'TT',size(y,2),'x',x,'y',y,'xbar',mean(x));
 rats_fit = stan('file','rats.stan','data',rats_dat,'verbose',true);
 print(rats_fit);
 ```
-which should look something like this:
+which should look something like this (compare to Rstan run [here](http://www.personal.psu.edu/mar36/blogs/the_ubuntu_r_blog/2012/09/comparing-stan-to-jags-for-bayesian-inference-part-1.html):
 ```
 Inference for Stan model: rats_model
 4 chains: each with iter=(1000,1000,1000,1000); warmup=(0,0,0,0); thin=(1,1,1,1); 4000 iterations saved.
