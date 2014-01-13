@@ -7,7 +7,7 @@ MatlabStan has the following dependencies:
 
 The first two are covered in detail for different platforms in the [Stan Manual](https://github.com/stan-dev/stan/releases/download/v2.1.0/stan-reference-2.1.0.pdf) (Section 2 and Appendix B).
 
-[MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) is a single Matlab file; installation simply add it to your Matlab path.
+[MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) is a single Matlab file; install by simply adding it to your Matlab path.
 
 ##Installation
 MatlabStan is written in pure Matlab. To install:
