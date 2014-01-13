@@ -13,7 +13,7 @@ The first two are covered in detail for different platforms in the [Stan Manual]
 MatlabStan is written in pure Matlab. To install:
 
 1. Obtain a copy [here](https://github.com/brian-lau/MatlabStan/archive/master.zip) or clone the repo.
-2. Add the resulting folder to your Matlab path. The `+mstan` is a package folder that does not need to be added to the path, although its [parent folder does](http://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html#brfynt_-3).
+2. Add the resulting folder to your Matlab path. `+mstan` is a package folder that does not need to be added to the path, although its [parent folder does](http://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html#brfynt_-3).
 3. Edit the file `stan_home.m` in the `+mstan` directory to point to the parent folder of your CmdStan installation.
 
 ###Optional
