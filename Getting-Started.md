@@ -1,4 +1,4 @@
-#Prerequisites
+##Prerequisites
 MatlabStan has the following dependencies:
 1. C++ compiler
 2. [CmdStan](http://mc-stan.org/cmdstan.html): 2.0.1 or greater
@@ -8,7 +8,7 @@ The first two are covered in detail for different platforms in the [Stan Manual]
 
 [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) is a single Matlab file; installation simply add it to your Matlab path.
 
-#Installation
+##Installation
 MatlabStan is written in pure Matlab. Installation is easy:
 
 1. Obtain a copy [here](https://github.com/brian-lau/MatlabStan/archive/master.zip) or clone the repo.
@@ -18,9 +18,9 @@ MatlabStan is written in pure Matlab. Installation is easy:
 ###Optional
 Installing Steve Eddins's [linewrap](http://www.mathworks.com/matlabcentral/fileexchange/9909-line-wrap-a-string) function is useful for dealing with unwrapped messages. His [xUnit test framework](http://www.mathworks.com/matlabcentral/fileexchange/22846-matlab-xunit-test-framework) is required if you want to run the unit tests.
 
-#Using MatlabStan
+##Using MatlabStan
 
-## Example: eight schools
+### Example: eight schools
 This is the classic 'eight schools' example from Section 5.5 of [Gelman et al (2003)](http://stat.columbia.edu/~gelman/book/). The following can be compared to the [Rstan](https://github.com/stan-dev/rstan/wiki/RStan-Getting-Started) and [Pystan](https://github.com/stan-dev/pystan/blob/develop/README.rst) versions.
 ```
 schools_code = {
