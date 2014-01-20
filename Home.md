@@ -9,6 +9,7 @@ Some useful tips:
 * Printing progress information to screen
 * Using notifications when sampling is complete
 * Stopping model fitting early
+* Passing parameter sets as structures
 
 ##Examples
 * Linear regression
