@@ -4,4 +4,12 @@ The following three sections mirror as much as possible the documentation for [P
 * [Optimization in Stan](https://github.com/brian-lau/MatlabStan/wiki/Optimization-in-Stan)
 * [Avoiding recompilation of Stan models](https://github.com/brian-lau/MatlabStan/wiki/Avoiding-recompilation-in-Stan-models)
 
+Some useful tips:
+* Compiling Stan components from Matlab
+* Printing progress information to screen
+* Using notifications when sampling is complete
+* Stopping model fitting early
+
 ##Examples
+* Linear regression
+* Logistic regression
