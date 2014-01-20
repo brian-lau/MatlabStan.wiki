@@ -26,8 +26,11 @@ dat = struct('N',length(y2),'y',y2);
 sm = StanModel('model_code',stdnorm);
 op = sm.optimizing('data',dat,'verbose',true);
 op.sim
+print(op);
 
 % Alternatively, call stan()
 op2 = stan('model_code',stdnorm,'method','optimize','data',dat);
-op.sim
+op2.sim
+
+print(op2);
 ```
