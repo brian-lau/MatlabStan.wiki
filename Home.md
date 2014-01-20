@@ -5,7 +5,7 @@ The following three sections mirror as much as possible the documentation for [P
 * [Avoiding recompilation of Stan models](https://github.com/brian-lau/MatlabStan/wiki/Avoiding-recompilation-in-Stan-models)
 
 Some useful tips:
-* Compiling Stan components from Matlab
+* [Compiling Stan components from Matlab](https://github.com/brian-lau/MatlabStan/wiki/Compiling-Stan-components-from-Matlab)
 * Printing progress information to screen
 * Using notifications when sampling is complete
 * Stopping model fitting early
