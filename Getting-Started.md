@@ -3,7 +3,7 @@ MatlabStan has the following dependencies:
 
 1. C++ compiler
 2. [CmdStan](http://mc-stan.org/cmdstan.html): 2.0.1 or greater
-3. [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/):  0.3.0 or greater
+3. [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/):  0.4.0 or greater
 
 The first two are covered in detail for different platforms in the [Stan Manual](https://github.com/stan-dev/stan/releases/download/v2.1.0/stan-reference-2.1.0.pdf) (Section 2 and Appendix B).
 
