@@ -1,4 +1,4 @@
-Before any model fitting can be done, Stan models must be translated to C++ code and compiled. This is done automatically when using the `stan` function. In addition, the `StanModel` class exposes a method for compiling models, as well as the underlying Stan components. For example, to build the stan compiler:
+Before any model fitting can be done, Stan models must be translated to C++ code and compiled. This can be done automatically when using the `stan` function. In addition, the `StanModel` class exposes a method for compiling models, as well as the underlying Stan components. For example, to build the stan compiler:
 ```
 m = StanModel('verbose',true);
 m.compile('stanc');
