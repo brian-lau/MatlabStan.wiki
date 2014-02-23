@@ -26,7 +26,7 @@ fit = model.sampling('data',data,'warmup',50000,'verbose',false);
 % Attach the listener
 addlistener(fit,'exit',@exitHandler);
 ```
-where the listener callback is defined as:
+where the listener callback is defined as (make sure this function is in your Matlab path):
 ```
 function exitHandler(src,data)
    fprintf('\n');
