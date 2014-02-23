@@ -36,6 +36,5 @@ function exitHandler(src,data)
    disp(src.exit_value)
    fprintf('\n');
 end
-
 ```
 Currently, notifications are sent only when sampling completes successfully. This will expanded in the future to include different notifications. More information can be found in the [Matlab documentation](http://www.mathworks.com/help/matlab/matlab_oop/learning-to-use-events-and-listeners.html).
