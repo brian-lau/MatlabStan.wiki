@@ -1,4 +1,3 @@
-##Notification when a process finishes
 StanFit objects issue a notification when sampling is complete. This is useful, for example, when something should be done when sampling is finished. Below is a minimal example of listening for the exit notification:
 ```
 model_code = {
