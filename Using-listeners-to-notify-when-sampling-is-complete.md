@@ -1,4 +1,4 @@
-StanFit objects issue a notification when sampling is complete. This is useful, for example, when for automating things that should be done when sampling is finished. Below is a minimal example of listening for the exit notification:
+StanFit objects issue a notification when sampling is complete. This is useful for automating things that should be done when sampling is finished. Below is a minimal example of listening for the exit notification:
 ```
 model_code = {
 'data {'
