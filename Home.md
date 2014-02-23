@@ -7,7 +7,7 @@ The following three sections mirror as much as possible the documentation for [P
 Some useful tips:
 * [Compiling Stan components from Matlab](https://github.com/brian-lau/MatlabStan/wiki/Compiling-Stan-components-from-Matlab)
 * Printing progress information to screen
-* Using notifications when sampling is complete
+* [Using listeners to notify when sampling is complete](https://github.com/brian-lau/MatlabStan/wiki/Using-listeners-to-notify-when-sampling-is-complete)
 * Stopping model fitting early
 * Passing parameter sets as structures
 
