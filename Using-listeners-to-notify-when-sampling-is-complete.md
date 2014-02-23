@@ -21,7 +21,7 @@ model = StanModel('model_code',model_code);
 model.compile();
 
 % Create the StanFit object, with some extra warmup so the notification isn't immediately triggered
-fit = model.sampling('data',data,'warmup',100000,'verbose',false);
+fit = model.sampling('data',data,'warmup',50000,'verbose',false);
 
 % Attach the listener
 addlistener(fit,'exit',@exitHandler);
