@@ -3,3 +3,4 @@ By default, optimization and sampling do not block the Matlab command line. Thes
 fit = stan('model_code',code,'data',data);
 fit.block();
 ```
+The second method is to [use listeners to notify when sampling is complete](https://github.com/brian-lau/MatlabStan/wiki/Using-listeners-to-notify-when-sampling-is-complete).
