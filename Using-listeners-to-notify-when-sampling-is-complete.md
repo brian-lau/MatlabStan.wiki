@@ -16,7 +16,12 @@ model_code = {
 
 data = struct('N',10,'y',[0, 1, 0, 0, 0, 0, 0, 0, 0, 1]);
 
-fit = stan('model_code',model_code,'data',data,'verbose',false,'iter',50000);
+model = StanModel('model_code',model_code);
+% Compile the Stan model. This takes a bit
+model.compile();
+
+% Create the StanFit object, with some extra warmup so the notification isn't immediately triggered
+fit = model.sampling('data',data,'warmup',100000,'verbose',false);
 
 % Attach the listener
 addlistener(fit,'exit',@exitHandler);
