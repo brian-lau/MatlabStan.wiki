@@ -17,7 +17,8 @@ model_code = {
 data = struct('N',10,'y',[0, 1, 0, 0, 0, 0, 0, 0, 0, 1]);
 
 model = StanModel('model_code',model_code);
-% Compile the Stan model. This takes a bit
+
+% Compile the Stan model. This takes a bit of time
 model.compile();
 
 % Create the StanFit object, with some extra warmup so the notification isn't immediately triggered
