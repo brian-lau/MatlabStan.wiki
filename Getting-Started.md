@@ -124,7 +124,7 @@ fit.traceplot;
 
 ###Example: rats
 Classic [bugs](http://mathstat.helsinki.fi/openbugs/Examples/Rats.html)
-[rats.stan](https://raw2.github.com/brian-lau/MatlabStan/master/Tests/rats.stan)
+[rats.stan](https://raw.github.com/brian-lau/MatlabStan/master/Examples/rats.stan)
 [rats.txt](https://raw.github.com/wiki/stan-dev/rstan/rats.txt)
 ```
 rats = importdata('rats.txt');
