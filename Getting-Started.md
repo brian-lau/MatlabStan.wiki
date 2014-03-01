@@ -124,8 +124,8 @@ fit.traceplot;
 
 ###Example: rats
 Classic hierarchical normal model; a description and corresponding BUGS model can be found [here](http://mathstat.helsinki.fi/openbugs/Examples/Rats.html). You can find the Stan model 
-[here](https://raw.github.com/brian-lau/MatlabStan/master/Examples/rats.stan), and the data
-[here](https://raw.github.com/wiki/stan-dev/rstan/rats.txt). 
+[rats.stan](https://raw.github.com/brian-lau/MatlabStan/master/Examples/rats.stan), and the data
+[rats.txt](https://raw.github.com/wiki/stan-dev/rstan/rats.txt). 
 ```
 rats = importdata('rats.txt');
 y = rats.data;
