@@ -62,7 +62,7 @@ Stan models can also be defined using a file. For example, download the file [`e
 ```
 fit1 = stan('file','eight_schools.stan','data',schools_dat,'iter',1000,'chains',4);
 ```
-Once a model is fitted, we can reuse the result as an input to `stan` with other data or settings. This saves us from having to compile the C++ code again (see also ). For example, if we want to sample more iterations:
+Once a model is fitted, we can reuse the result as an input to `stan` with other data or settings. This saves us from having to compile the C++ code again (see also [here](https://github.com/brian-lau/MatlabStan/wiki/Avoiding-recompilation-in-Stan-models)). For example, if we want to sample more iterations:
 ```
 fit2 = stan('fit',fit1,'data',schools_dat,'iter',10000,'chains',4);
 ```
