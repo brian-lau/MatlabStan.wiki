@@ -1,4 +1,4 @@
-StanFit objects issue a notification when sampling is complete. This is useful for automating things that should be done when sampling is finished. Below is a minimal example of listening for the exit notification:
+`StanFit` objects issue a notification when sampling is complete. This is useful for automating things that should be done when sampling is finished. Below is a minimal example of listening for the exit notification:
 ```
 model_code = {
 'data {'
@@ -38,4 +38,4 @@ function exitHandler(src,data)
    fprintf('\n');
 end
 ```
-Currently, notifications are sent only when sampling completes successfully. This will expanded in the future to include different notifications. More information can be found in the [Matlab documentation](http://www.mathworks.com/help/matlab/matlab_oop/learning-to-use-events-and-listeners.html).
+Currently, notifications are sent only when sampling completes successfully. This may be expanded in the future to include different notifications. More information can be found in the [Matlab documentation](http://www.mathworks.com/help/matlab/matlab_oop/learning-to-use-events-and-listeners.html).
