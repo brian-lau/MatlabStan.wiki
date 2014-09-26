@@ -25,12 +25,16 @@ dat = struct('N',length(y2),'y',y2);
 % Explicitly declare model & and optimize via method call
 sm = StanModel('model_code',stdnorm);
 op = sm.optimizing('data',dat,'verbose',true);
-op.sim
+op.extract
 print(op);
 
 % Alternatively, call stan()
 op2 = stan('model_code',stdnorm,'method','optimize','data',dat);
-op2.sim
-
+op2.extract
 print(op2);
+
+% Change algorithm, without recompiling model
+op3 = stan('fit',op2,'method','optimize','data',dat,'algorithm','bfgs');
+op3.extract
+print(op3);
 ```
