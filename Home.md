@@ -10,7 +10,7 @@ Some useful tips:
 * [Using listeners to notify when sampling is complete](https://github.com/brian-lau/MatlabStan/wiki/Using-listeners-to-notify-when-sampling-is-complete)
 * [Blocking the Matlab command line](https://github.com/brian-lau/MatlabStan/wiki/Blocking-the-Matlab-command-line)
 * Stopping model fitting early
-* Passing parameter sets as structures
+* [Passing parameter sets as structures](https://github.com/brian-lau/MatlabStan/wiki/Passing-parameter-sets-as-structures)
 
 ##Examples
 * Linear regression
