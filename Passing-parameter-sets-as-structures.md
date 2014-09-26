@@ -1,4 +1,4 @@
-You can change the default parameter settings by passing name/value pairs or as structures to `stan` or `StanModel`.
+You can change the default parameter settings by passing name/value pairs or a structure to `stan` or `StanModel`.
 ```
 % name/value pairs
 fit = stan('model_code',model_code,'data',data,'verbose',true);
