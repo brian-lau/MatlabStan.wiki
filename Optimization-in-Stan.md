@@ -33,7 +33,7 @@ op2 = stan('model_code',stdnorm,'method','optimize','data',dat);
 op2.extract
 print(op2);
 
-% Change algorithm, without recompiling model
+% Change algorithm, without recompiling model (default is LBFGS)
 op3 = stan('fit',op2,'method','optimize','data',dat,'algorithm','bfgs');
 op3.extract
 print(op3);
