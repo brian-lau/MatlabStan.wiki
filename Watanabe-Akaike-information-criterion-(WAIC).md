@@ -36,7 +36,6 @@ data = struct('N',numel(y),'J',size(X,2),'X',X,'y',y);
 hibbs_fit = stan('model_code',model,'data',data,'verbose',true);
 
 log_lik = hibbs_fit.extract.log_lik;
-
 mstan.waic(log_lik)
 ```
 
