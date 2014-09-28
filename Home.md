@@ -11,7 +11,7 @@ Some useful tips:
 * [Blocking the Matlab command line](https://github.com/brian-lau/MatlabStan/wiki/Blocking-the-Matlab-command-line)
 * Stopping model fitting early
 * [Passing parameter sets as structures](https://github.com/brian-lau/MatlabStan/wiki/Passing-parameter-sets-as-structures)
-* Watanabe-Akaike information criterion (WAIC)
+* [Watanabe-Akaike information criterion (WAIC)](https://github.com/brian-lau/MatlabStan/wiki/Watanabe-Akaike-information-criterion-(WAIC))
 
 ##Examples
 * Linear regression
