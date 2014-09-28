@@ -1,6 +1,6 @@
 Waic example from [Vehtari & Gelman 2014](http://www.stat.columbia.edu/~gelman/research/unpublished/waic_stan.pdf).
 
-'''
+```
 y = [44.6 57.76 49.91 61.34 49.60 61.79 48.95 44.70 59.17 53.94...
      46.55 54.74 50.27 51.24 46.32]';
 growth = [2.4 2.89 .85 4.21 3.02 3.62 1.08 -.39 3.86 2.27 .38 1.04 2.36 1.72 .1]';
@@ -36,4 +36,4 @@ hibbs_fit = stan('model_code',model,'data',data,'verbose',true);
 log_lik = hibbs_fit.extract.log_lik;
 
 mstan.waic(log_lik)
-'''
+```
