@@ -1,5 +1,6 @@
 Waic examples from [Vehtari & Gelman 2014](http://www.stat.columbia.edu/~gelman/research/unpublished/waic_stan.pdf).
-Forecasting elections from the economy
+
+Forecasting elections from the economy:
 ```
 y = [44.6 57.76 49.91 61.34 49.60 61.79 48.95 44.70 59.17 53.94...
      46.55 54.74 50.27 51.24 46.32]';
@@ -39,7 +40,7 @@ log_lik = hibbs_fit.extract.log_lik;
 mstan.waic(log_lik)
 ```
 
-Scaled eight schools
+Scaled eight schools:
 ```
 schools_code = {
    'data {'
