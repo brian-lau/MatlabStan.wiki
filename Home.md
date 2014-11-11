@@ -1,10 +1,9 @@
-##Documentation
 The following three sections mirror as much as possible the documentation for [PyStan](https://pystan.readthedocs.org/en/latest/index.html):
 * [Getting Started](https://github.com/brian-lau/MatlabStan/wiki/Getting-Started)
 * [Optimization in Stan](https://github.com/brian-lau/MatlabStan/wiki/Optimization-in-Stan)
 * [Avoiding recompilation of Stan models](https://github.com/brian-lau/MatlabStan/wiki/Avoiding-recompilation-in-Stan-models)
 
-Some useful tips:
+##Some useful tips
 * [Compiling Stan components from Matlab](https://github.com/brian-lau/MatlabStan/wiki/Compiling-Stan-components-from-Matlab)
 * [Setting Stan parameters](https://github.com/brian-lau/MatlabStan/wiki/Controlling-Stan-behavior-using-parameters)
 * Printing progress information to screen
@@ -13,6 +12,9 @@ Some useful tips:
 * Stopping model fitting early
 * [Passing parameter sets as structures](https://github.com/brian-lau/MatlabStan/wiki/Passing-parameter-sets-as-structures)
 * [Watanabe-Akaike information criterion (WAIC)](https://github.com/brian-lau/MatlabStan/wiki/Watanabe-Akaike-information-criterion-(WAIC))
+
+##Troubleshooting
+* [Solving issues with GLIBCXX and libstdc](https://github.com/brian-lau/MatlabStan/wiki/Solving-issues-with-GLIBCXX-and-libstdc)
 
 ##Examples
 * Linear regression
