@@ -38,4 +38,6 @@ function exitHandler(src,data)
    fprintf('\n');
 end
 ```
+`src` will be a `StanFit` object, so for doing anything useful, you would replace the `fprintf` statements with operations or function calls operating on the `StanFit` object.
+
 Currently, notifications are sent only when sampling completes successfully. This may be expanded in the future to include different notifications. More information can be found in the [Matlab documentation](http://www.mathworks.com/help/matlab/matlab_oop/learning-to-use-events-and-listeners.html).
