@@ -1,18 +1,17 @@
 ##Prerequisites
 MatlabStan has the following dependencies:
 
-1. C++ compiler
-2. [CmdStan](http://mc-stan.org/cmdstan.html): 2.0.1 or greater
-3. [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/):  0.4.0 or greater
+1. [CmdStan](http://mc-stan.org/cmdstan.html): 2.0.1 or greater
+2. [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/):  0.4.0 or greater
 
-The first two are covered in detail for different platforms in the [Stan Manual](http://mc-stan.org/manual.html) (Section 2 and Appendix B).
+The first is covered in detail for different platforms in the [CmdStan Manual](https://github.com/stan-dev/cmdstan/releases/download/v2.6.0/cmdstan-guide-2.6.0.pdf).
 
 [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) is two Matlab files; install by simply adding them to your Matlab path.
 
 ##Installation
-MatlabStan is written in pure Matlab. To install:
+To install MatlabStan:
 
-1. Obtain a copy [here](https://github.com/brian-lau/MatlabStan/archive/master.zip) or clone the repo.
+1. Obtain a copy [here](https://github.com/brian-lau/MatlabStan/releases/latest) or clone the repo.
 2. Add the resulting folder to your Matlab path. `+mstan` is a package folder that does not need to be added to the path, although its [parent folder does](http://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html#brfynt_-3).
 3. Edit the file `stan_home.m` in the `+mstan` directory to point to the parent folder of your CmdStan installation.
 
@@ -105,13 +104,13 @@ For each parameter, N_Eff is a crude measure of effective sample size,
 and R_hat is the potential scale reduction factor on split chains (at 
 convergence, R_hat=1).
 ```
-The `extract` method returns a struct or struct arrayfor parameters of interest
+The `extract` method returns a struct or struct array for parameters of interest
 ```
-% return a struct with all parameters
+% return a struct with all parameters when none specifically requested
 la = fit.extract('permuted',true);  
 mu = la.mu
 
-% return an array with selected parameter
+% return an array with requested parameter
 mu2 = fit.extract('pars','mu').mu;
 
 % returns individual chains (each array element is a chain)
@@ -124,12 +123,23 @@ fit.traceplot;
 
 ###Example: rats
 Classic hierarchical normal model; a description and corresponding BUGS model can be found [here](http://mathstat.helsinki.fi/openbugs/Examples/Rats.html). You can find the Stan model 
-[rats.stan](https://raw.github.com/brian-lau/MatlabStan/master/Examples/rats.stan), and the data
-[rats.txt](https://raw.github.com/wiki/stan-dev/rstan/rats.txt). Fitting the model
+[rats.stan](https://raw.github.com/brian-lau/MatlabStan/master/Examples/rats.stan). Fitting the model
 ```
-rats = importdata('rats.txt');
-y = rats.data;
+y = [151, 145, 147, 155, 135, 159, 141, 159, 177, 134, ...
+160, 143, 154, 171, 163, 160, 142, 156, 157, 152, 154, 139, 146, ...
+157, 132, 160, 169, 157, 137, 153, 199, 199, 214, 200, 188, 210, ...
+189, 201, 236, 182, 208, 188, 200, 221, 216, 207, 187, 203, 212, ...
+203, 205, 190, 191, 211, 185, 207, 216, 205, 180, 200, 246, 249, ...
+263, 237, 230, 252, 231, 248, 285, 220, 261, 220, 244, 270, 242, ...
+248, 234, 243, 259, 246, 253, 225, 229, 250, 237, 257, 261, 248, ...
+219, 244, 283, 293, 312, 272, 280, 298, 275, 297, 350, 260, 313, ...
+273, 289, 326, 281, 288, 280, 283, 307, 286, 298, 267, 272, 285, ...
+286, 303, 295, 289, 258, 286, 320, 354, 328, 297, 323, 331, 305, ...
+338, 376, 296, 352, 314, 325, 358, 312, 324, 316, 317, 336, 321, ...
+334, 302, 302, 323, 331, 345, 333, 316, 291, 324];
+y = reshape(y,30,5);
 x = [8 15 22 29 36];
+
 rats_dat = struct('N',size(y,1),'TT',size(y,2),'x',x,'y',y,'xbar',mean(x));
 
 rats_fit = stan('file','rats.stan','data',rats_dat,'verbose',true);
