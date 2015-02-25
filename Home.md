@@ -14,7 +14,7 @@ The following three sections mirror as much as possible the documentation for [P
 * [Watanabe-Akaike information criterion (WAIC)](https://github.com/brian-lau/MatlabStan/wiki/Watanabe-Akaike-information-criterion-(WAIC))
 
 ##Troubleshooting
-* [Solving issues with GLIBCXX and libstdc](https://github.com/brian-lau/MatlabStan/wiki/Solving-issues-with-GLIBCXX-and-libstdc)
+* [Solving issues with GLIBCXX and libstdc](https://github.com/brian-lau/MatlabStan/wiki/Solving-issues-with-GLIBCXX-and-libstdc) (Linux)
 
 ##Examples
 * Linear regression
