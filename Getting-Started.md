@@ -1,10 +1,10 @@
 ##Prerequisites
 MatlabStan has the following dependencies:
 
-1. [CmdStan](http://mc-stan.org/cmdstan.html): 2.0.1 or greater
+1. [CmdStan](http://mc-stan.org/interfaces/cmdstan.html): 2.0.1 or greater
 2. [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/):  0.4.0 or greater
 
-The first is covered in detail for different platforms in the [CmdStan Manual](https://github.com/stan-dev/cmdstan/releases/download/v2.6.0/cmdstan-guide-2.6.0.pdf).
+The first is covered in detail for different platforms in the [CmdStan Manual](http://mc-stan.org/documentation/).
 
 [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) is two Matlab files; install by simply adding them to your Matlab path.
 
@@ -16,7 +16,7 @@ To install MatlabStan:
 3. Edit the file `stan_home.m` in the `+mstan` directory to point to the parent folder of your CmdStan installation.
 
 ###Optional
-Aki Vehtari's package for Pareto smoothed importance sampling leave-one-out (PSIS-LOO) cross-validation is included in the `psis` directory. Add this to the path as well if you want to use it.
+Aki Vehtari's package for [Pareto smoothed importance sampling leave-one-out (PSIS-LOO) cross-validation](https://github.com/avehtari/MatlabPSIS) is included in the `psis` directory. Add this to your Matlab path as well if you want to use it.
 
 Installing Steve Eddins's [linewrap](http://www.mathworks.com/matlabcentral/fileexchange/9909-line-wrap-a-string) function is useful for dealing with unwrapped messages. His [xUnit test framework](http://www.mathworks.com/matlabcentral/fileexchange/22846-matlab-xunit-test-framework) is required if you want to run the unit tests.
 
