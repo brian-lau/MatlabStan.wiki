@@ -16,6 +16,8 @@ To install MatlabStan:
 3. Edit the file `stan_home.m` in the `+mstan` directory to point to the parent folder of your CmdStan installation.
 
 ###Optional
+Aki Vehtari's package for Pareto smoothed importance sampling leave-one-out (PSIS-LOO) cross-validation is included in the `psis` directory. Add this to the path as well if you want to use it.
+
 Installing Steve Eddins's [linewrap](http://www.mathworks.com/matlabcentral/fileexchange/9909-line-wrap-a-string) function is useful for dealing with unwrapped messages. His [xUnit test framework](http://www.mathworks.com/matlabcentral/fileexchange/22846-matlab-xunit-test-framework) is required if you want to run the unit tests.
 
 ##Using MatlabStan
