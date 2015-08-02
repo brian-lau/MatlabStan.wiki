@@ -11,11 +11,12 @@ The following three sections mirror as much as possible the documentation for [P
 * [Blocking the Matlab command line](https://github.com/brian-lau/MatlabStan/wiki/Blocking-the-Matlab-command-line)
 * Stopping model fitting early
 * [Passing parameter sets as structures](https://github.com/brian-lau/MatlabStan/wiki/Passing-parameter-sets-as-structures)
+
+##Examples
+* Linear regression
+* Logistic regression
 * [Watanabe-Akaike information criterion (WAIC)](https://github.com/brian-lau/MatlabStan/wiki/Watanabe-Akaike-information-criterion-(WAIC))
 
 ##Troubleshooting
 * [Solving issues with GLIBCXX and libstdc](https://github.com/brian-lau/MatlabStan/wiki/Solving-issues-with-GLIBCXX-and-libstdc) (Linux)
 
-##Examples
-* Linear regression
-* Logistic regression
