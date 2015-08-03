@@ -9,7 +9,7 @@ The following three sections mirror as much as possible the documentation for [P
 * [Printing progress information to screen](https://github.com/brian-lau/MatlabStan/wiki/Printing-progress-information-to-screen)
 * [Using listeners to notify when sampling is complete](https://github.com/brian-lau/MatlabStan/wiki/Using-listeners-to-notify-when-sampling-is-complete)
 * [Blocking the Matlab command line](https://github.com/brian-lau/MatlabStan/wiki/Blocking-the-Matlab-command-line)
-* Stopping model fitting early
+* [Stopping model fitting early](https://github.com/brian-lau/MatlabStan/wiki/Stopping-model-fitting-early)
 * [Passing parameter sets as structures](https://github.com/brian-lau/MatlabStan/wiki/Passing-parameter-sets-as-structures)
 
 ##Examples
@@ -19,4 +19,3 @@ The following three sections mirror as much as possible the documentation for [P
 
 ##Troubleshooting
 * [Solving issues with GLIBCXX and libstdc](https://github.com/brian-lau/MatlabStan/wiki/Solving-issues-with-GLIBCXX-and-libstdc) (Linux)
-
