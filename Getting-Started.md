@@ -15,7 +15,7 @@ To install MatlabStan:
 2. Add the resulting folder to your Matlab path. `+mstan` is a package folder that does not need to be added to the path, although its [parent folder does](http://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html#brfynt_-3).
 3. Edit the file `stan_home.m` in the `+mstan` directory to point to the parent folder of your CmdStan installation.
 
-###Optional
+##Optional
 Aki Vehtari's package for [Pareto smoothed importance sampling leave-one-out (PSIS-LOO) cross-validation](https://github.com/avehtari/MatlabPSIS) is included in the `psis` directory. Add this to your Matlab path as well if you want to use it.
 
 Installing Steve Eddins's [linewrap](http://www.mathworks.com/matlabcentral/fileexchange/9909-line-wrap-a-string) function is useful for dealing with unwrapped messages. His [xUnit test framework](http://www.mathworks.com/matlabcentral/fileexchange/22846-matlab-xunit-test-framework) is required if you want to run the unit tests.
