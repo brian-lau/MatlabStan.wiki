@@ -9,3 +9,5 @@ fit.verbose = true;
 fit.verbose = false;
 fit.check();
 ```
+
+More advanced checking can be implemented using [listeners to notify when sampling is complete](https://github.com/brian-lau/MatlabStan/wiki/Using-listeners-to-notify-when-sampling-is-complete).
