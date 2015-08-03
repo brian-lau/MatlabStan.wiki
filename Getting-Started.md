@@ -59,7 +59,7 @@ eta = fit.extract('permuted',true).eta;
 mean(eta)
 
 ```
-Stan models can also be defined using a file. For example, download the file [`eight_schools.stan`](https://raw2.github.com/brian-lau/MatlabStan/master/Tests/eight_schools.stan) into your working directory and use the following call:
+Stan models can also be defined using a file. For example, download the file [`eight_schools.stan`](https://github.com/stan-dev/example-models/blob/master/misc/eight_schools/eight_schools.stan) into your working directory and use the following call:
 ```
 fit1 = stan('file','eight_schools.stan','data',schools_dat,'iter',1000,'chains',4);
 ```
