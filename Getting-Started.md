@@ -4,7 +4,7 @@ MatlabStan has the following dependencies:
 1. [CmdStan](http://mc-stan.org/interfaces/cmdstan.html): 2.0.1 or greater
 2. [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/):  0.4.0 or greater
 
-The first is covered in detail for different platforms in the [CmdStan Manual](http://mc-stan.org/documentation/).
+Installing CmdStan is covered in detail for different platforms in the [CmdStan Manual](http://mc-stan.org/interfaces/cmdstan.html). Note that CmdStan must be built, so it requires make and a C++ compiler.
 
 [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) is two Matlab files; install by simply adding them to your Matlab path.
 
