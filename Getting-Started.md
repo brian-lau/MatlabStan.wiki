@@ -1,4 +1,4 @@
-##Prerequisites
+## Prerequisites
 MatlabStan has the following dependencies:
 
 1. [CmdStan](http://mc-stan.org/interfaces/cmdstan.html): 2.0.1 or greater
@@ -8,19 +8,19 @@ Installing CmdStan is covered in detail for different platforms in the [CmdStan 
 
 [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) is two Matlab files; install by simply adding them to your Matlab path.
 
-##Installation
+## Installation
 To install MatlabStan:
 
 1. Obtain a copy [here](https://github.com/brian-lau/MatlabStan/releases/latest) or clone the repo.
 2. Add the resulting folder to your Matlab path. `+mstan` is a package folder that does not need to be added to the path, although its [parent folder does](http://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html#brfynt_-3).
 3. Edit the file `stan_home.m` in the `+mstan` directory to point to the parent folder of your CmdStan installation.
 
-##Optional
+## Optional
 Aki Vehtari's package for [Pareto smoothed importance sampling leave-one-out (PSIS-LOO) cross-validation](https://github.com/avehtari/MatlabPSIS) is included in the `psis` directory. Add this to your Matlab path as well if you want to use it.
 
 Installing Steve Eddins's [linewrap](http://www.mathworks.com/matlabcentral/fileexchange/9909-line-wrap-a-string) function is useful for dealing with unwrapped messages. His [xUnit test framework](http://www.mathworks.com/matlabcentral/fileexchange/22846-matlab-xunit-test-framework) is required if you want to run the unit tests.
 
-##Using MatlabStan
+## Using MatlabStan
 
 ### Example: eight schools
 This is a classic example from Section 5.5 of [Gelman et al (2003)](http://stat.columbia.edu/~gelman/book/). The following can be compared to the [Rstan](https://github.com/stan-dev/rstan/wiki/RStan-Getting-Started) and [Pystan](https://github.com/stan-dev/pystan/blob/develop/README.rst) versions.
@@ -123,7 +123,7 @@ Plotting traces is pretty basic at the moment
 fit.traceplot;
 ```
 
-###Example: rats
+### Example: rats
 Classic hierarchical normal model; a description and corresponding BUGS model can be found [here](http://mathstat.helsinki.fi/openbugs/Examples/Rats.html). You can find the Stan model 
 [rats.stan](https://raw.github.com/brian-lau/MatlabStan/master/Examples/rats.stan). Fitting the model
 ```
