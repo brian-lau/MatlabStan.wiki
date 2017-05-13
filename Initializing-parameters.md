@@ -32,7 +32,8 @@ fit.sim.warmup.alpha(1,:)
 
 %% Initialize all parameters to 0
 fit = stan(params,'init',0);
-% The first iteration is close to zero, since the initial conditions themselves are not saved
+% The first iteration is close to zero, since the initial conditions themselves 
+% are not saved
 fit.sim.warmup.alpha(1,:)
 
 %% Initialize one parameter (mu_beta) to zero, and the rest uniformly from (-2,+2)
