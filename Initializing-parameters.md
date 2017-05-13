@@ -1,3 +1,4 @@
+Parameters defined in the parameters block are initialized randomly in the range -2 to +2 by default. This can be changed using the `init` property as illustrated below:
 ```
 y = [151, 145, 147, 155, 135, 159, 141, 159, 177, 134, ...
 160, 143, 154, 171, 163, 160, 142, 156, 157, 152, 154, 139, 146, ...
@@ -22,8 +23,7 @@ params = struct('file','rats.stan','data',rats_dat,...
 
 %% Default initialization is uniformly from (-2,+2)
 fit = stan(params);
-% Look at the first sample from the warmup phase for parameter alpha,
-% which is a vector parameter
+% Look at the first sample from the warmup for parameter alpha, which is a vector
 fit.sim.warmup.alpha(1,:)
 
 %% Initialization is uniformly from (-10,+10)
