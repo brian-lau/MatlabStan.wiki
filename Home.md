@@ -12,6 +12,7 @@ The following three sections mirror as much as possible the documentation for [P
 * [Stopping model fitting early](https://github.com/brian-lau/MatlabStan/wiki/Stopping-model-fitting-early)
 * [Passing parameter sets as structures](https://github.com/brian-lau/MatlabStan/wiki/Passing-parameter-sets-as-structures)
 * [Setting initial conditions for parameters](https://github.com/brian-lau/MatlabStan/wiki/Initializing-parameters)
+* [Extracting samples from StanFit object](https://github.com/brian-lau/MatlabStan/wiki/Extracting-samples)
 
 ## Examples
 * Linear regression
