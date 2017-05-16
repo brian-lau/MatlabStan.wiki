@@ -13,6 +13,7 @@ The following three sections mirror as much as possible the documentation for [P
 * [Passing parameter sets as structures](https://github.com/brian-lau/MatlabStan/wiki/Passing-parameter-sets-as-structures)
 * [Setting initial conditions for parameters](https://github.com/brian-lau/MatlabStan/wiki/Initializing-parameters)
 * [Extracting samples from StanFit object](https://github.com/brian-lau/MatlabStan/wiki/Extracting-samples)
+* [Printing CmdStan's fit summary](https://github.com/brian-lau/MatlabStan/wiki/CmdStan-summary)
 
 ## Examples
 * Linear regression
