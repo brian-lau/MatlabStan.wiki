@@ -1,7 +1,7 @@
 Fits can be summarized using the `print` method of a `StanFit` object.
 ```
 fit.print();
-Inference for Stan model: anon_model_model
+Inference for Stan model: eight_schools_model
 4 chains: each with iter=(1000,1000,1000,1000); warmup=(0,0,0,0); thin=(1,1,1,1); 4000 iterations saved.
 Warmup took (0.071, 0.075, 0.088, 0.079) seconds, 0.31 seconds total
 Sampling took (0.12, 0.12, 0.11, 0.11) seconds, 0.45 seconds total
