@@ -1,6 +1,7 @@
-MCMC samples obtained by calling the `stan` function or the `sampling` method of a `StanModel` object are stored in a `StanFit` object. Using the schools example from the [Readme](https://github.com/brian-lau/MatlabStan/blob/master/README.md#example),
+MCMC samples obtained by calling the `stan` function or the `sampling` method of a `StanModel` object are stored in a `StanFit` object. Using the schools example from the [Readme](https://github.com/brian-lau/MatlabStan/blob/master/README.md#example):
 ```
 % This defaults to 1000 samples, following 1000 warmup samples
+% Note that if 'inc_warmup' is not set true, the default is not to keep warmup samples
 fit = stan('model_code',schools_code,'data',schools_dat,'inc_warmup',true)
 
 fit = 
