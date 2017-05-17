@@ -1,7 +1,9 @@
-This is a Matlab version of a [multivariate gaussian mixture model by Dr. Maggie Lieu](https://maggielieu.com/2017/03/21/multivariate-gaussian-mixture-model-done-properly/)
+This is a Matlab version of a [multivariate gaussian mixture model by Dr. Maggie Lieu](https://maggielieu.com/2017/03/21/multivariate-gaussian-mixture-model-done-properly/).
 
+Generate a mixture of three gaussians with four dimensions:
 ```
 rng(1234)
+
 % First cluster
 mu1 = [0 0 0 0];
 sigma1 = eye(4)*0.1;
@@ -22,7 +24,7 @@ norms = [norm1 ; norm2 ; norm3];
 
 mixture_data = struct('N',N,'D',Dim,'K',3,'y',norms);
 ```
-
+Model definition:
 ```
 mixture_model = {
    'data {'
