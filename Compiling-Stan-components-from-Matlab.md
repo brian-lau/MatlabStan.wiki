@@ -3,7 +3,7 @@ Before any model fitting can be done, Stan models must be translated to C++ code
 model = StanModel('verbose',true);
 model.compile('stanc');
 ```
-The other main components of CmdStan can also be built (`libstan.a`, `libstanc.a`, and `print`). Note that compilation is a blocking, and Matlab will be busy until compilation is finished.
+The other main components of CmdStan can also be built (`libstan.a`, `libstanc.a`, `stansummary`, and `print` (deprecated)). Note that Matlab will be busy until compilation is finished.
 
 We could then define a model and compile that too:
 ```
