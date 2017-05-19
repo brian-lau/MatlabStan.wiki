@@ -10,7 +10,6 @@ The following three sections mirror as much as possible the documentation for [P
 * [Using listeners to notify when sampling is complete](https://github.com/brian-lau/MatlabStan/wiki/Using-listeners-to-notify-when-sampling-is-complete)
 * [Blocking the Matlab command line](https://github.com/brian-lau/MatlabStan/wiki/Blocking-the-Matlab-command-line)
 * [Stopping model fitting early](https://github.com/brian-lau/MatlabStan/wiki/Stopping-model-fitting-early)
-* [Passing parameter sets as structures](https://github.com/brian-lau/MatlabStan/wiki/Passing-parameter-sets-as-structures)
 * [Setting initial conditions for parameters](https://github.com/brian-lau/MatlabStan/wiki/Initializing-parameters)
 * [Extracting samples from StanFit object](https://github.com/brian-lau/MatlabStan/wiki/Extracting-samples)
 * [Printing CmdStan's fit summary](https://github.com/brian-lau/MatlabStan/wiki/CmdStan-summary)
