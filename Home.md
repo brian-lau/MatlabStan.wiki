@@ -5,6 +5,7 @@ The following three sections mirror as much as possible the documentation for [P
 
 ## Some useful tips
 * [Compiling Stan components from Matlab](https://github.com/brian-lau/MatlabStan/wiki/Compiling-Stan-components-from-Matlab)
+* [Compilation options](https://github.com/brian-lau/MatlabStan/wiki/Compilation-options)
 * [Setting Stan parameters](https://github.com/brian-lau/MatlabStan/wiki/Controlling-Stan-behavior-using-parameters)
 * [Setting initial conditions for parameters](https://github.com/brian-lau/MatlabStan/wiki/Initializing-parameters)
 * [Printing progress information to screen](https://github.com/brian-lau/MatlabStan/wiki/Printing-progress-information-to-screen)
