@@ -1,4 +1,4 @@
-Compilation options can be set by passing flags to the `compile` method. The current configuration can be obtained by calling `config`:
+Compilation options can be set by passing flags to the `compile` method. Options are documented in section B.6 of the [CmdStan manual](https://github.com/stan-dev/cmdstan/releases/download/v2.15.0/cmdstan-guide-2.15.0.pdf). The current configuration can be obtained by calling `config`:
 ```
 model = StanModel();
 
