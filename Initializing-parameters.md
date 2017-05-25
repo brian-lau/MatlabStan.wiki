@@ -46,7 +46,7 @@ fit = stan(params,'init',struct('mu_beta',4,'alpha',10*ones(1,30)));
 fit.sim.warmup.mu_beta(1,:)
 fit.sim.warmup.alpha(1,:)
 ```
-Different inits can be specified for each chain:
+#### Different inits can be specified for each chain:
 ```
 %% Initialize chains with different inits
 fit = stan(params,'chains',2,'init',[0 10]);
