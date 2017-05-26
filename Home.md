@@ -20,7 +20,8 @@ The following three sections mirror as much as possible the documentation for [P
 * Logistic regression
 * [Multivariate gaussian mixture model](https://github.com/brian-lau/MatlabStan/wiki/Multivariate-gaussian-mixture-model)
 * [Watanabe-Akaike information criterion (WAIC)](https://github.com/brian-lau/MatlabStan/wiki/Watanabe-Akaike-information-criterion-(WAIC))
-Aki Vehtari has translated examples from the book Bayesian Data Analysis, 3rd ed by Gelman, Carlin, Stern, Dunson, Vehtari, and Rubin (BDA3) here [BDA demos](https://github.com/avehtari/BDA_m_demos).
+
+Aki Vehtari has translated the examples from Bayesian Data Analysis, 3rd ed by Gelman, Carlin, Stern, Dunson, Vehtari, and Rubin (BDA3) into MatlabStan [here](https://github.com/avehtari/BDA_m_demos).
 
 ## Troubleshooting
 * [Solving issues with GLIBCXX and libstdc](https://github.com/brian-lau/MatlabStan/wiki/Solving-issues-with-GLIBCXX-and-libstdc) (Linux)
