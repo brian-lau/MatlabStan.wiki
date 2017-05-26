@@ -21,6 +21,7 @@ The following three sections mirror as much as possible the documentation for [P
 ## Examples
 * Linear regression
 * Logistic regression
+* [Vector autoregression with covariates](https://github.com/brian-lau/MatlabStan/wiki/Vector-autoregression)
 * [Multivariate gaussian mixture model](https://github.com/brian-lau/MatlabStan/wiki/Multivariate-gaussian-mixture-model)
 * [Watanabe-Akaike information criterion (WAIC)](https://github.com/brian-lau/MatlabStan/wiki/Watanabe-Akaike-information-criterion-(WAIC))
 
