@@ -1,4 +1,4 @@
-Compiling models takes time. It is in our interest to avoid recompiling models whenever possible. If the same model is going to be used repeatedly, we would like to compile it just once.
+Compiling models takes time so if the same model is going to be used repeatedly, we would like to compile it just once.
 
 Within sessions you can avoid recompiling a model in two ways. The simplest method is to reuse a fit object in the call to `stan`:
 ```
