@@ -1,4 +1,6 @@
 Currently working on branch [parfor](https://github.com/brian-lau/MatlabStan/tree/parfor)
+
+A simple example demonstrating how to use `parfor` to run Stan on a parallel pool with multiple datasets:
 ```
 model_code = {
 'data {'
