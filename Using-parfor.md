@@ -52,3 +52,33 @@ end
 tocBytes(gcp)
 toc
 ```
+This should produce the following:
+```
+Starting parallel pool (parpool) using the 'local' profile ... connected to 2 workers.
+Stan is sampling with 2 chains...
+Stan is sampling with 4 chains...
+Model: bernoulli, id: Rf9IULUgVhbbzIyvHYoGU, #chains=2, seed=209978
+Model: bernoulli, id: 4GxOFExHVU45BRZSU2AFr, #chains=4, seed=209977
+Stan is sampling with 1 chains...
+Model: bernoulli, id: DwHvz6PAc0L2IRcQKRvjQe, #chains=1, seed=210954
+Stan is sampling with 3 chains...
+Model: bernoulli, id: FMN6ovJRgkslCvIpRiwwJC, #chains=3, seed=211006
+Stan is sampling with 4 chains...
+Model: bernoulli, id: BdjgP4v521XVArOe2NFvnJ, #chains=4, seed=211672
+             BytesSentToWorkers    BytesReceivedFromWorkers
+             __________________    ________________________
+
+    1        13796                 3.3822e+07              
+    2        11672                 3.3755e+07              
+    Total    25468                 6.7578e+07              
+
+Elapsed time is 50.871062 seconds.
+```
+And comparing the estimates:
+```
+theta
+    0.1000    0.3000    0.5000    0.7000    0.9000
+
+arrayfun(@(x) mean(x.extract.theta),fit)
+    0.1670    0.3324    0.4172    0.4165    0.7496
+```
