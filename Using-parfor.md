@@ -52,7 +52,7 @@ end
 tocBytes(gcp)
 toc
 ```
-This should produce the following:
+This should produce something similar to the following:
 ```
 Starting parallel pool (parpool) using the 'local' profile ... connected to 2 workers.
 Stan is sampling with 2 chains...
