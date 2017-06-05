@@ -9,6 +9,7 @@ The following three sections mirror as much as possible the documentation for [P
 * [Compilation options](https://github.com/brian-lau/MatlabStan/wiki/Compilation-options)
 * [Setting Stan parameters](https://github.com/brian-lau/MatlabStan/wiki/Controlling-Stan-behavior-using-parameters)
 * [Setting initial conditions for parameters](https://github.com/brian-lau/MatlabStan/wiki/Initializing-parameters)
+* [Using 'parfor'](https://github.com/brian-lau/MatlabStan/wiki/Using-parfor)
 ### While running
 * [Printing progress information to screen](https://github.com/brian-lau/MatlabStan/wiki/Printing-progress-information-to-screen)
 * [Using listeners to notify when sampling is complete](https://github.com/brian-lau/MatlabStan/wiki/Using-listeners-to-notify-when-sampling-is-complete)
