@@ -20,13 +20,15 @@ The following three sections mirror as much as possible the documentation for [P
 * [Printing CmdStan's fit summary](https://github.com/brian-lau/MatlabStan/wiki/CmdStan-summary)
 
 ## Examples
+* [Multivariate gaussian mixture model](https://github.com/brian-lau/MatlabStan/wiki/Multivariate-gaussian-mixture-model)
+* [Watanabe-Akaike information criterion (WAIC)](https://github.com/brian-lau/MatlabStan/wiki/Watanabe-Akaike-information-criterion-(WAIC))
+
+Work in progress
 * Linear regression
 * [Logistic regression](https://github.com/brian-lau/MatlabStan/wiki/Logistic-regression)
 * [Vector autoregression with covariates](https://github.com/brian-lau/MatlabStan/wiki/Vector-autoregression)
-* [Multivariate gaussian mixture model](https://github.com/brian-lau/MatlabStan/wiki/Multivariate-gaussian-mixture-model)
 * [Hierarchical growth curves](https://github.com/brian-lau/MatlabStan/wiki/Hierarchical-growth-curves)
 * [State space models](https://github.com/brian-lau/MatlabStan/wiki/State-space-models)
-* [Watanabe-Akaike information criterion (WAIC)](https://github.com/brian-lau/MatlabStan/wiki/Watanabe-Akaike-information-criterion-(WAIC))
 
 Aki Vehtari has translated the examples from [Bayesian Data Analysis, 3rd ed](http://www.stat.columbia.edu/~gelman/book/) into Matlab, with some examples using MatlabStan [here](https://github.com/avehtari/BDA_m_demos).
 
